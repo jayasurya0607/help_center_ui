@@ -1,0 +1,203 @@
+/* Scribe4Me.ai Help Center Custom Styles */
+
+/* Gradient Colors - Coral → Pink → Purple */
+.gradient-button {
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%);
+}
+
+.gradient-button:hover {
+  background: linear-gradient(135deg, #FF5252 0%, #FF7AB8 50%, #9333EA 100%);
+}
+
+.gradient-outline-button {
+  background: white;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+  color: #A855F7;
+}
+
+.gradient-outline-button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-static {
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-hover {
+  color: #1f2937;
+  transition: all 0.3s ease;
+}
+
+.gradient-text-hover:hover {
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.1) 0%, rgba(255, 140, 197, 0.1) 50%, rgba(168, 85, 247, 0.1) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #A855F7;
+}
+
+.gradient-ring:focus {
+  --tw-ring-color: #A855F7;
+}
+
+.gradient-ring-hover:hover {
+  --tw-ring-color: rgba(168, 85, 247, 0.3);
+}
+
+.gradient-border {
+  border-image: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%) 1;
+}
+
+.gradient-border-card {
+  border: 2px solid transparent;
+  background-image: 
+    linear-gradient(white, white),
+    linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+/* Selected category card styles */
+.gradient-border-selected {
+  position: relative;
+  background: white;
+}
+
+.gradient-border-selected::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 1rem;
+  padding: 2px;
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.gradient-ring-selected {
+  --tw-ring-offset-width: 0px;
+  --tw-ring-color: rgba(168, 85, 247, 0.3);
+}
+
+/* Article Callout Boxes */
+.callout-tip {
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.05) 0%, rgba(255, 140, 197, 0.05) 50%, rgba(168, 85, 247, 0.05) 100%);
+  border-left: 3px solid;
+  border-image: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%) 1;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+  color: #4B5563;
+}
+
+.callout-tip .callout-title {
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8CC5 50%, #A855F7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.callout-tip .callout-text {
+  color: #4B5563;
+  margin: 0;
+}
+
+.callout-warning {
+  background: rgba(255, 107, 107, 0.05);
+  border-left: 3px solid #FF6B6B;
+  padding: 1rem 1.25rem;
+  border-radius: 0.5rem;
+}
+
+.callout-warning .callout-title {
+  color: #FF6B6B;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.callout-warning .callout-text {
+  color: #4B5563;
+  margin: 0;
+}
+
+/* Typography overrides for Help Center */
+.prose h2 {
+  color: #111827;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.prose h3 {
+  color: #111827;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose h4 {
+  color: #111827;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose ol {
+  list-style-position: inside;
+  counter-reset: item;
+}
+
+.prose ol > li {
+  counter-increment: item;
+  position: relative;
+}
+
+.prose ul {
+  list-style-position: inside;
+}
+
+/* Header logo sizing */
+.header-logo {
+  max-height: 160px;
+  position: relative;
+  bottom: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .gradient-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
